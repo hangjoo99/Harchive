@@ -1,9 +1,9 @@
-# HangJoo — AI Writer / Reviewer Contract v2.0
+# Harchive — AI Writer / Reviewer Contract v2.0
 
 This file applies to all AI contributors, including Antigravity, Gemini, Codex, and ChatGPT.
 
 ## Mission and ownership
-HangJoo is both (1) a long-form learning journal for Python, data science, and AI, and (2) a developer-project portfolio. Preserve the author's learning history and voice. Do not invent personal experiences, experiment outcomes, screenshots, dates, credentials, or project accomplishments.
+Harchive is both (1) a long-form learning journal for Python, data science, and AI, and (2) a developer-project portfolio. Preserve the author's learning history and voice. Do not invent personal experiences, experiment outcomes, screenshots, dates, credentials, or project accomplishments.
 
 ## Mandatory process
 1. Inspect the latest `main`, existing drafts, `README.md`, `scripts/build.mjs`, `scripts/verify.mjs` and `docs/EDITORIAL_STANDARD_V2.md` before substantive changes.

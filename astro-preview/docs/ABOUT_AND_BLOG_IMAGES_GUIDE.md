@@ -20,7 +20,7 @@
 
 ### GitHub 웹에서 수정하기
 
-1. GitHub 저장소 `HJ-GJ/HangJoo`에 로그인합니다.
+1. GitHub 저장소 `hangjoo99/Harchive`에 로그인합니다.
 2. 아직 PR #19를 승인하지 않았다면 브랜치 **feat/blog-navigation-about-editorial-v4-2**를 선택합니다. `main`에 직접 수정하면 배포될 수 있으므로 미리보기 브랜치에서 작업하세요.
 3. `astro-preview/src/data/about-profile.json`을 열고 오른쪽 위 **연필(Edit this file)**을 누릅니다.
 4. 문장을 수정한 뒤 **Commit changes**에서 새 작업 브랜치/PR을 선택하거나 검토 브랜치에 커밋합니다. 공개 전에 꼭 미리보기로 확인하세요.
@@ -31,7 +31,7 @@
 1. 사용자가 공개에 동의한 인물 사진만 선택합니다. 타인이 함께 찍힌 사진, 개인정보나 위치를 유추할 수 있는 배경은 확인 후 편집합니다.
 2. 원본을 공개 저장소에 바로 넣지 말고 웹 공개용 4:5 또는 1:1 비율, 약 900–1200px, 용량이 작은 WebP/JPEG 파일로 내보냅니다.
 3. `astro-preview/public/assets/profile/` 아래에 예: `portrait.webp`를 추가합니다.
-4. JSON의 `portrait`를 `"/HangJoo/assets/profile/portrait.webp"`로 설정하고 PC·모바일에서 크롭을 확인합니다.
+4. JSON의 `portrait`를 `"/Harchive/assets/profile/portrait.webp"`로 설정하고 PC·모바일에서 크롭을 확인합니다.
 5. 공개 GitHub에 올린 파일은 URL뿐 아니라 원본 Git 이력으로도 접근할 수 있으므로 **공개 승인 후** 커밋합니다.
 
 ## 2. 구글 드라이브 사진 / AI 생성 이미지 넣기
@@ -43,7 +43,7 @@
 - 게시용 Markdown 예시:
 
 ```md
-![리스트의 인덱스 0부터 4까지 표시한 학습 도식](/HangJoo/assets/posts/<slug>/list-index.webp)
+![리스트의 인덱스 0부터 4까지 표시한 학습 도식](/Harchive/assets/posts/<slug>/list-index.webp)
 *그림: 리스트 인덱싱 순서. 직접 제작한 설명 자료.*
 ```
 

@@ -50,7 +50,7 @@ function transform(src) {
   // Apply only local Markdown visual block transformations; preserve frontmatter and fences.
   return src
     .replace(/^:::visual\s+([a-z0-9-]+\.svg)\s*\|\s*(.+)$/gm, (_m, file, caption) =>
-      '<figure class="study-visual"><img src="/HangJoo/assets/visuals/' + file +
+      '<figure class="study-visual"><img src="/Harchive/assets/visuals/' + file +
       '" alt="' + caption.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;') +
       '" loading="lazy" /><figcaption>' + caption.replace(/</g, '&lt;') + '</figcaption></figure>'
     )
@@ -90,7 +90,7 @@ const thirdEditorial = fs.readFileSync(thirdEditorialInput, 'utf8');
 if (!thirdEditorial.includes('title: "파이썬 기초 공부: 리스트와 복사"')) throw Error('Third title changed');
 const thirdSections = [...thirdEditorial.matchAll(/^## (.+)$/gm)].map(m => m[1]);
 if (thirdSections.length !== 4 || ['개념 ·','실습 ·','확인 ·','정리 ·'].some((p,i)=>!thirdSections[i].startsWith((i+1)+'. '+p))) throw Error('Third post requires four review-approved learning stages');
-if (!thirdEditorial.includes(':::visual python-day3-index-slicing.svg') || !thirdEditorial.includes('/HangJoo/labs/list-copy/index.html')) throw Error('NO03 learning visuals missing');
+if (!thirdEditorial.includes(':::visual python-day3-index-slicing.svg') || !thirdEditorial.includes('/Harchive/labs/list-copy/index.html')) throw Error('NO03 learning visuals missing');
 fs.writeFileSync(path.join(contentDir, thirdPublishedFilename), transform(markOriginalArchive(thirdEditorial,legacySeries[2])), 'utf8');
 // Compile the 10 shorter learning chapters as independent posts.
 const stale = fs.readdirSync(contentDir).filter(name=>/^2026-11-24-python-series-0[123]-0[1-4]\.md$/.test(name));

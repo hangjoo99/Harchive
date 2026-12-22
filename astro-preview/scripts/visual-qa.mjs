@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 import {chromium} from 'playwright';
 
-const base = 'http://127.0.0.1:4321/HangJoo/';
+const base = 'http://127.0.0.1:4321/Harchive/';
 const out = path.resolve('qa-output');
 const imgDir = path.join(out, 'screenshots');
 fs.mkdirSync(imgDir, {recursive:true});
@@ -75,11 +75,11 @@ try{
     assert.equal(categories,4);
     assert.equal(await home.locator('.studio-navigation-group [aria-label="Categories"] .studio-nav-icon').count(),4);
     const brand=home.locator('.studio-profile');
-    assert.equal(await brand.getAttribute('href'),'/HangJoo/');
+    assert.equal(await brand.getAttribute('href'),'/Harchive/');
     assert.equal(await home.locator('.studio-primary-nav a').count(),1);
     assert.equal(await home.locator('.studio-visitor').count(),1);
 
-    assert.equal(await home.locator('.studio-menu-links a[href^="https://github.com/"]').first().getAttribute('href'),'https://github.com/HJ-GJ');
+    assert.equal(await home.locator('.studio-menu-links a[href^="https://github.com/"]').first().getAttribute('href'),'https://github.com/hangjoo99');
     assert.equal(await home.locator('.site-header').count(),0);
   });
   const verifySidebarGutter=async(page,contentSelector)=>{
@@ -733,7 +733,7 @@ try{
   await artSmall.close();
 
   const data={builtFrom:'Actual Astro output, localhost preview',createdAt:new Date().toISOString(),
-    basePath:'/HangJoo/',shots,checks,errors,passed:checks.filter(x=>x.status==='PASS').length,failed:errors.length};
+    basePath:'/Harchive/',shots,checks,errors,passed:checks.filter(x=>x.status==='PASS').length,failed:errors.length};
   fs.writeFileSync(path.join(out,'qa-results.json'),JSON.stringify(data,null,2));
   const checklist=['# HangJoo v4.0 | Visual QA','',
     'Source: actual Astro build, GitHub PR for Wide Studio redesign, not public Pages','',

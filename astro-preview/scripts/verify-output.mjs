@@ -62,7 +62,7 @@ for (const hiddenUntilOpen of ['Cho Hyeong Joo', 'AI와 함께 배우고', 'note
   if (closedCover.includes(hiddenUntilOpen)) throw Error('Closed notebook should show only HJ, not: ' + hiddenUntilOpen);
 }
 const openedNotebook = home.split('<div class="hj-book-pages"')[1]?.split('<button class="hj-book-cover"')[0] ?? '';
-for (const required of ['A PAGE OF NOTES','새로 이해한 개념','직접 확인한 코드','다음에 알아볼 내용','HangJoo\'s Lab / Vol. 01','hj-book-overline']) {
+for (const required of ['A PAGE OF NOTES','새로 이해한 개념','직접 확인한 코드','다음에 알아볼 내용','Harchive / Vol. 01','hj-book-overline']) {
   if (!openedNotebook.includes(required)) throw Error('Original lined notebook missing: ' + required);
 }
 if (!closedCover.includes('PERSONAL ARCHIVE') || closedCover.includes('HJ / PERSONAL ARCHIVE') || !closedCover.includes('THE NOTEBOOK')) {
@@ -89,8 +89,8 @@ if (home.includes('class="primary-link"')) {
 for (const text of ['All Posts','공개된 글 주제별 보기','CATEGORIES','OTHER','studio-menu-links','data-side-category','writing-quick-categories','writing-entry','writing.html','[Python] 첫 코드와 print() 출력']) {
   if (!listing.includes(text)) throw Error('Archive missing: '+text);
 }
-if (!listing.includes('href="/HangJoo/posts/2026-11-24-python-series-01-01.html"') ||
-    listing.includes('href="/HangJoo/posts/2026-10-13-python-day1-basics-and-conditionals.html"')) {
+if (!listing.includes('href="/Harchive/posts/2026-11-24-python-series-01-01.html"') ||
+    listing.includes('href="/Harchive/posts/2026-10-13-python-day1-basics-and-conditionals.html"')) {
   throw Error('Archive must list short chapter 01-1 while keeping full original off the list');
 }
 if (!listing.includes('writing-result-count')) throw Error('Expected visible result count');
@@ -137,10 +137,10 @@ if (home.includes('Recent · 최신 글') || article.includes('Recent · 최신 
 for (const section of ['study','projects','info','reviews']) {
   const html=categoryHtmls[section];
   if(!html.includes('class="container category-page"') || !html.includes('data-sort-mode="newest"') || !html.includes('data-sort-mode="oldest"') || !html.includes('categories/'+section+'.html?sort=oldest')) throw Error('Dedicated category sorting page missing: '+section);
-  if (!home.includes('href="/HangJoo/categories/'+section+'.html"')) throw Error('Home category card does not point to distinct page: '+section);
+  if (!home.includes('href="/Harchive/categories/'+section+'.html"')) throw Error('Home category card does not point to distinct page: '+section);
 }
 if(!aboutHtml.includes('class="container about-page"') || !aboutHtml.includes('의료공학 전공') || !aboutHtml.includes('육군 장교') || !aboutHtml.includes('NVIDIA AI Agent Campus') || !aboutHtml.includes('about-portrait')) throw Error('Public About page missing verified profile sections');
-if(!home.includes('href="/HangJoo/about.html"')) throw Error('About teaser does not link to the distinct page');
+if(!home.includes('href="/Harchive/about.html"')) throw Error('About teaser does not link to the distinct page');
 if (!listing.includes('data-section="study"')) throw Error('Python articles should default to study');
 if (listing.includes('data-section="projects"')) throw Error('Unpublished project content leaked into archive');
 // v3.8 global workspace remains shared between Home, All Posts and both articles.
@@ -167,7 +167,7 @@ for(const marker of ['.studio-navigation-group','.studio-nav-count','.studio-pro
   if(!sidebarCSS.includes(marker))throw Error('Clean sidebar CSS missing: '+marker);
 }
 for (const page of [home, listing, article, secondArticle, thirdArticle]) {
-  if (!page.includes('https://github.com/HJ-GJ"')) throw Error('GitHub header/footer must link to personal profile');
+  if (!page.includes('https://github.com/hangjoo99"')) throw Error('GitHub header/footer must link to personal profile');
   if (page.includes('class="studio-side-note"')) throw Error('Removed sidebar bottom sentence reintroduced');
   for (const group of ['CATEGORIES','OTHER','Study Notes','Projects','Useful Info','Reviews']) {
     if (!page.includes(group)) throw Error('Sidebar heading missing: '+group);
@@ -177,7 +177,7 @@ for (const page of [home, listing, article, secondArticle, thirdArticle]) {
 for (const [page, phrase] of [[home,'[Python] 리스트 실수와 점수 관리 실습'],[listing,'[Python] 반복문과 range()']]) {
   if (!page.includes(phrase)) throw Error('New post missing from homepage/archive');
 }
-if (!listing.includes('href="/HangJoo/posts/2026-11-24-python-series-02-01.html"')) {
+if (!listing.includes('href="/Harchive/posts/2026-11-24-python-series-02-01.html"')) {
   throw Error('New short loop article permalink missing from archive');
 }
 
@@ -187,10 +187,10 @@ for (const text of ['id="archive-search"','id="archive-search-input"','name="q"'
 if (home.includes('class="site-header"') || article.includes('class="site-header"')) {
   throw Error('Duplicate top navigation was reintroduced');
 }
-for (const marker of ['HangJoo\'s Lab','All Posts','CATEGORIES','OTHER','Study Notes','Projects','Useful Info','Reviews','Search']) {
+for (const marker of ['Harchive','All Posts','CATEGORIES','OTHER','Study Notes','Projects','Useful Info','Reviews','Search']) {
   if(!home.includes(marker)) throw Error('Sidebar navigation missing: '+marker);
 }
-if(home.includes('href="/HangJoo/#recent"'))throw Error('Removed Recent sidebar link still present');
+if(home.includes('href="/Harchive/#recent"'))throw Error('Removed Recent sidebar link still present');
 
 for (const text of ['[Python] 변수와 조건문','개념 ·','실습 ·','확인 ·','정리 ·',
                     'Python은 어떤 언어일까?', '프로그래밍 언어란 무엇일까?',
@@ -226,7 +226,7 @@ if (home.includes('Click to open / 펼쳐보기') || home.includes('class="noteb
 if (!home.includes('id="about"') || !home.includes('Cho Hyeong Joo')) {
   throw Error('Full About introduction must stay on homepage');
 }
-if (!article.includes('href="/HangJoo/writing.html"')) throw Error('Article back navigation is not archive');
+if (!article.includes('href="/Harchive/writing.html"')) throw Error('Article back navigation is not archive');
 const nav = article.match(/<aside class="toc"[\s\S]*?<\/aside>/)?.[0] ?? '';
 if (!nav.includes('<summary>목차</summary>')) throw Error('Expected simple TOC title');
 if ((nav.match(/class="toc-entry"/g)||[]).length !== 4 || (nav.match(/class="toc-entry toc-entry--sub"/g)||[]).length < 4) throw Error('Expected four major sections plus H3 subheads');
@@ -247,12 +247,12 @@ if (!fs.existsSync(path.join(dist, 'assets/visuals/python-day2-loop-flow.svg')))
 const actualPosts=fs.readdirSync(path.join(dist,'posts')).filter(file=>file.endsWith('.html')).sort();
 const expectedPosts=['2026-10-13-python-day1-basics-and-conditionals.html','2026-10-14-python-day2-loops-for-while.html','2026-11-23-python-lists-and-copy.html',...chapterIds.map(id=>id+'.html')].sort();
 if (JSON.stringify(actualPosts)!==JSON.stringify(expectedPosts)) throw Error('Unapproved drafts published or permalink changed: '+actualPosts.join(','));
-for (const marker of ['[Python] 리스트와 복사','No.03','개념 ·','실습 ·','확인 ·','정리 ·','python-day3-index-slicing.svg','study-lab-frame','/HangJoo/labs/list-copy/index.html']) {
+for (const marker of ['[Python] 리스트와 복사','No.03','개념 ·','실습 ·','확인 ·','정리 ·','python-day3-index-slicing.svg','study-lab-frame','/Harchive/labs/list-copy/index.html']) {
   if (!thirdArticle.includes(marker)) throw Error('NO03 missing required part: '+marker);
 }
 const thirdNav = thirdArticle.match(/<aside class="toc"[\s\S]*?<\/aside>/)?.[0] || '';
 if ((thirdNav.match(/class="toc-entry"/g)||[]).length !== 4 || (thirdNav.match(/class="toc-entry toc-entry--sub"/g)||[]).length < 4) throw Error('NO03 TOC requires four major chapters and H3 sections');
-if (!home.includes('공개 글 10편') || !listing.includes('href="/HangJoo/posts/2026-11-24-python-series-03-04.html"') || listing.includes('href="/HangJoo/posts/2026-11-23-python-lists-and-copy.html"')) throw Error('Ten-part series list not visible or legacy article leaked into archive');
+if (!home.includes('공개 글 10편') || !listing.includes('href="/Harchive/posts/2026-11-24-python-series-03-04.html"') || listing.includes('href="/Harchive/posts/2026-11-23-python-lists-and-copy.html"')) throw Error('Ten-part series list not visible or legacy article leaked into archive');
 if (!fs.existsSync(path.join(dist,'assets/visuals/python-day3-index-slicing.svg'))) throw Error('NO03 indexing diagram not deployed');
 if (!labHtml.includes('data-mode="deep"') || !labHtml.includes('data-action="replace"') || !labHtml.includes('hangjoo-copy-lab-height')) throw Error('NO03 lab missing its interaction controls');
 
@@ -263,15 +263,15 @@ for(let i=0;i<chapterPages.length;i++){
      !html.includes('series-bottom-navigation')||!html.includes('series-entry-meta')&&html.includes('class="article-heading"')&&false){
     throw Error('Series navigation missing: '+chapter);
   }
-  if(!html.includes('href="/HangJoo/posts/2026-11-24-python-series-'))throw Error('Chapter links missing: '+chapter);
+  if(!html.includes('href="/Harchive/posts/2026-11-24-python-series-'))throw Error('Chapter links missing: '+chapter);
   if((html.match(/class="toc-entry"/g)||[]).length>2)throw Error('Short chapter must have at most two top-level H2 sections: '+chapter);
   if(!html.includes('class="toc-entry toc-entry--sub"'))throw Error('Short chapter requires meaningful H3 sections: '+chapter);
 }
 for(const [legacy,chapter] of [[article,chapterIds[0]],[secondArticle,chapterIds[3]],[thirdArticle,chapterIds[6]]]){
-  if(!legacy.includes('ORIGINAL EDITION')||!legacy.includes('href="/HangJoo/posts/'+chapter+'.html"')) throw Error('Stable old URL missing short-series navigation: '+chapter);
+  if(!legacy.includes('ORIGINAL EDITION')||!legacy.includes('href="/Harchive/posts/'+chapter+'.html"')) throw Error('Stable old URL missing short-series navigation: '+chapter);
 }
 const copyPart=chapterPages[8];
-if(!copyPart.includes('study-lab-frame') || !copyPart.includes('/HangJoo/labs/list-copy/index.html'))
+if(!copyPart.includes('study-lab-frame') || !copyPart.includes('/Harchive/labs/list-copy/index.html'))
   throw Error('Copy lab missing from short third-series chapter');
 if(!chapterPages[6].includes('python-day3-index-slicing.svg'))
   throw Error('Index visualization missing from short first list chapter');

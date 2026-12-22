@@ -1,7 +1,7 @@
-# HangJoo Astro prototype (not deployed)
+# Harchive — Astro source and migration preview
 
-An independent **Astro 7** experiment inside the existing `HJ-GJ/HangJoo` repository.
-It is intentionally nested in `astro-preview/` so the current hand-built Pages site, article URL, assets and all unpublished drafts remain untouched.
+An independent **Astro 7** experiment inside the existing `hangjoo99/Harchive` repository.
+It is intentionally nested in `astro-preview/` so the published site output, assets, and drafts remain separate from the source. This branch targets the future `/Harchive/` URL; production remains unchanged until cutover.
 
 ## Local validation
 
@@ -15,7 +15,7 @@ npm run check:output
 npm run dev
 ```
 
-Local dev uses the configured GitHub Pages base path `/HangJoo/`. Do not point GitHub Pages at `astro-preview/dist` until Founder approval and compatibility review.
+Local dev uses the configured GitHub Pages base path `/Harchive/`. Do not point GitHub Pages at `astro-preview/dist` until Founder approval and compatibility review.
 
 ## What is actually implemented
 

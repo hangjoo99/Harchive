@@ -11,10 +11,10 @@ const sections = [{key:'study',name:'Study Notes'},{key:'projects',name:'프로�
 const countSection = key => posts.filter(post=>post.data.section===key).length;
 const formattedDate = (date) => date.toLocaleDateString('ko-KR', {timeZone:'UTC', year:'numeric', month:'2-digit', day:'2-digit'});
 ---
-<BaseLayout title="All Posts" description="HangJoo's Lab의 공개된 공부 기록과 경험을 주제별로 살펴봅니다.">
+<BaseLayout title="All Posts" description="Harchive의 공개된 공부 기록과 경험을 주제별로 살펴봅니다.">
   <main class="container writing-page" id="main-content">
     <header class="writing-page-header">
-      <p class="notebook-kicker">HANGJOO'S LAB / ARCHIVE</p>
+      <p class="notebook-kicker">HARCHIVE / ARCHIVE</p>
       <h1>All Posts</h1>
       <p>배운 내용을 다시 공부하고 찾아보며, 조금씩 제 것으로 만들어 온 기록을 모았습니다.</p>
     </header>

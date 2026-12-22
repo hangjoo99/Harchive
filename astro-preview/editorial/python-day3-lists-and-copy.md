@@ -376,8 +376,8 @@ False
 **직접 실험해 보기:** 다음 실험실에서 대입, 얕은 복사, 깊은 복사 버튼을 바꿔 보고, 내부 값 변경과 내부 리스트 교체를 각각 눌러 보세요. 어느 경우에 `original`이 바뀌는지 확인할 수 있습니다.
 
 <figure class="study-interactive-figure">
-  <iframe class="study-lab-frame" title="리스트 참조·얕은 복사·깊은 복사 비교 실험실" src="/HangJoo/labs/list-copy/index.html" loading="lazy"></iframe>
-  <figcaption>직접 버튼으로 비교하는 학습용 시뮬레이션입니다. Python 코드를 실제로 실행하는 환경은 아닙니다. <a href="/HangJoo/labs/list-copy/index.html" target="_blank" rel="noopener noreferrer">실험실을 큰 화면으로 열기</a></figcaption>
+  <iframe class="study-lab-frame" title="리스트 참조·얕은 복사·깊은 복사 비교 실험실" src="/Harchive/labs/list-copy/index.html" loading="lazy"></iframe>
+  <figcaption>직접 버튼으로 비교하는 학습용 시뮬레이션입니다. Python 코드를 실제로 실행하는 환경은 아닙니다. <a href="/Harchive/labs/list-copy/index.html" target="_blank" rel="noopener noreferrer">실험실을 큰 화면으로 열기</a></figcaption>
 </figure>
 
 ## 3. 확인 · 실수하기 쉬운 부분

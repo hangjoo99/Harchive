@@ -1,10 +1,11 @@
-# 📚 HangJoo — Personal Engineering & Study Blog
+# Harchive — Personal Engineering & Study Blog
 
 > **🔗 블로그 바로가기 링크 (Quick Access)**
-> - 🌐 **내 블로그 웹페이지 바로가기 (Live):** [**https://hj-gj.github.io/HangJoo/**](https://hj-gj.github.io/HangJoo/)
-> - 📖 **NO. 01:** [파이썬 기초 공부: 변수와 조건문](https://hj-gj.github.io/HangJoo/posts/2026-10-13-python-day1-basics-and-conditionals.html) · [Astro 공개 원고](./astro-preview/editorial/python-day1-from-zero.md)
-> - 📖 **NO. 02:** [파이썬 기초 공부: 반복문 for와 while](https://hj-gj.github.io/HangJoo/posts/2026-10-14-python-day2-loops-for-while.html) · [Astro 공개 원고](./astro-preview/editorial/python-day2-loops-for-while.md)
-> - 🏠 **GitHub 저장소:** [https://github.com/HJ-GJ/HangJoo](https://github.com/HJ-GJ/HangJoo)
+> 블로그 이름은 2026-12 Harchive로 변경되었습니다. 이전 주소(`/HangJoo/`)의 GitHub Pages는 더 이상 제공되지 않으며, 작성자 닉네임 HangJoo와 HJ 모노그램은 그대로입니다.
+> - 🌐 **내 블로그 웹페이지 바로가기 (Live):** [**https://hangjoo99.github.io/Harchive/**](https://hangjoo99.github.io/Harchive/)
+> - 📖 **NO. 01:** [파이썬 기초 공부: 변수와 조건문](https://hangjoo99.github.io/Harchive/posts/2026-10-13-python-day1-basics-and-conditionals.html) · [Astro 공개 원고](./astro-preview/editorial/python-day1-from-zero.md)
+> - 📖 **NO. 02:** [파이썬 기초 공부: 반복문 for와 while](https://hangjoo99.github.io/Harchive/posts/2026-10-14-python-day2-loops-for-while.html) · [Astro 공개 원고](./astro-preview/editorial/python-day2-loops-for-while.md)
+> - 🏠 **GitHub 저장소:** [https://github.com/hangjoo99/Harchive](https://github.com/hangjoo99/Harchive)
 > - 🎨 **현재 공개 디자인:** Clean Mint (`#F7FAF9` · `#168574`) × 개인 학습 노트 / 반응형 Astro
 
 일자별 **Python · NumPy · Pandas · Data & ML · Deep Learning** 학습 기록과 **Project ASCEND** 개발기를 수업 교재(**1. 이론 → 2. 실습 코드 → 3. 최종적으로 내가 알아낸 내용**) 흐름 그대로 한 권의 북커버 에디션처럼 엮어 보관하는 서가입니다.
@@ -15,8 +16,8 @@
 
 | 에디션 | 카테고리 | 제목 (클릭 시 웹 블로그 본문 이동) | 작성 일자 | 상태 |
 | :---: | :---: | --- | :---: | :---: |
-| **`NO. 01`** | `Python` | [**파이썬 기초 공부: 변수와 조건문**](https://hj-gj.github.io/HangJoo/posts/2026-10-13-python-day1-basics-and-conditionals.html) | `2026-10-13` | ✅ 공개 |
-| **`NO. 02`** | `Python` | [**파이썬 기초 공부: 반복문 for와 while**](https://hj-gj.github.io/HangJoo/posts/2026-10-14-python-day2-loops-for-while.html) | `2026-10-14` | ✅ 공개 (2026-11-22) |
+| **`NO. 01`** | `Python` | [**파이썬 기초 공부: 변수와 조건문**](https://hangjoo99.github.io/Harchive/posts/2026-10-13-python-day1-basics-and-conditionals.html) | `2026-10-13` | ✅ 공개 |
+| **`NO. 02`** | `Python` | [**파이썬 기초 공부: 반복문 for와 while**](https://hangjoo99.github.io/Harchive/posts/2026-10-14-python-day2-loops-for-while.html) | `2026-10-14` | ✅ 공개 (2026-11-22) |
 
 ---
 

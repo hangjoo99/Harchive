@@ -1,6 +1,8 @@
-# HangJoo Astro — Contribution Rules
+# Harchive Astro — Contribution Rules
 
 Follow the repository root `AGENTS.md` first, then these **Astro-preview-specific** rules.
+
+> **Harchive rebrand (Founder decision 2026-12-18):** Harchive is the blog brand; `HangJoo` remains the author's nickname, and HJ remains the visual author monogram. Preserve existing layout, article content and approval gates. The new `/Harchive/` base is for the coordinated rename; do not publish until old-link handling and the new deployment have been verified.
 
 1. Read `docs/CLEAN_MINT_DESIGN_V3.md` and `docs/JOURNAL_TITLES_TOC_V1.md` before touching homepage, article titles, templates or TOC.
 2. The owner chose **Clean Mint** and the homepage headline **새로 배운 것들을 / 차근차근 모아두는 공간**. Do not rewrite them without approval.
@@ -11,7 +13,7 @@ Follow the repository root `AGENTS.md` first, then these **Astro-preview-specifi
 7. Verify `npm run build && npm run check:output`, and check the rendered UI on mobile/desktop before requesting release. If validation was not executed, say so.
 8. Do not merge to `main` or switch GitHub Pages without separate Founder approval.
 
-9. Home and All Posts are separate. Homepage is a short introduction, an HJ notebook and the latest published entries; the archive is at `/HangJoo/writing.html` and owns an English left sidebar (`BROWSE / CATEGORIES / EXPLORE`) with real data-derived counts.
+9. Home and All Posts are separate. Homepage is a short introduction, an HJ notebook and the latest published entries; the archive is at `/Harchive/writing.html` and owns an English left sidebar (`BROWSE / CATEGORIES / EXPLORE`) with real data-derived counts.
 10. The header magnifying-glass search uses vector SVG and forwards `q` to the archive. On mobile, the archive sidebar is a collapsible native details panel. Keep category links functional and keyboard accessible.
 11. The owner's mobile visual complaint was **emoji-style rendering** of a notebook ornament, not overlapping badges. Use inline SVG or CSS-drawn decoration instead of emoji, dingbats or colored platform glyphs. Preserve reduced-motion behavior.
 12. Do not recreate demo entries in production: only `getCollection('blog')` approved published posts can populate home, notebook and archive.
@@ -41,10 +43,10 @@ Follow the repository root `AGENTS.md` first, then these **Astro-preview-specifi
 
 29. Publication section metadata: `src/content.config.ts` defaults missing `section` to `study` to preserve the two current Python articles. New approved posts must explicitly choose `study`, `projects`, `info`, or `reviews` as appropriate. Never fabricate cards, counts or private article data. Preserve legacy `#library` links while displaying `유용한 정보`.
 
-30. v3.9 owner reference: `docs/HANGJOO_V3_9_MENU_AND_NOTEBOOK.md`. The left menu MUST be clean grouped navigation (바로가기/카테고리/기타), four real published category counts, and no filler sentence at the bottom. The top GitHub link goes to the user's main GitHub profile `https://github.com/HJ-GJ`, not this repository.
+30. v3.9 owner reference: `docs/HANGJOO_V3_9_MENU_AND_NOTEBOOK.md`. The left menu MUST be clean grouped navigation (바로가기/카테고리/기타), four real published category counts, and no filler sentence at the bottom. The top GitHub link goes to the user's main GitHub profile `https://github.com/hangjoo99`, not this repository.
 31. The only production HJ home notebook is `src/components/InteractiveNotebook.astro` + `src/styles/book-concept.css`, based on the owner-supplied earliest interactive-concept HTML with a real 3D cover (`rotateY(-154deg)`) and paper underneath. No v3.8 pseudo-element rectangles or `notebook-interactive` selector may be added to this component. Preserve functional page link/close button, inert/aria-hidden and reduced-motion behavior. Keep the two original articles and URLs intact.
 
-32. v4.0 owner-approved final UI source: `docs/HANGJOO_V4_FINAL_RELEASE.md`. Desktop uses the compact sticky rounded sidebar with a centered HJ mark/brand/author and English `All Posts / CATEGORIES / OTHER`, category-specific uniform outline icons, no duplicate top menu and no Recent sidebar shortcut. Search is a functional All Posts search, not a decorative button; GitHub points to `https://github.com/HJ-GJ`.
+32. v4.0 owner-approved final UI source: `docs/HANGJOO_V4_FINAL_RELEASE.md`. Desktop uses the compact sticky rounded sidebar with a centered HJ mark/brand/author and English `All Posts / CATEGORIES / OTHER`, category-specific uniform outline icons, no duplicate top menu and no Recent sidebar shortcut. Search is a functional All Posts search, not a decorative button; GitHub points to `https://github.com/hangjoo99`.
 33. Keep visitor statistics as a neutral unavailable placeholder until genuine analytics are connected; never fabricate visitor counts. Preserve study/projects/info/reviews totals from actual published posts only.
 34. Keep Python NO.01 and NO.02 as immutable publication identities for listing numbers (not array positions); editorial Markdown H2 chapters use 1.,2.,3.,4. and H3 subtopics use 1-1.,1-2. etc. Preserve original permalink names and add legacy heading anchors for older deep links. The for/while diagram's branch labels must not clip or overlap lines.
 35. Keep the initial interactive HTML's subtle stickers/orbits and real hinged book without layering redundant pseudo-covers. Preserve reduced-motion, accessible buttons, original posts and unpublished drafts.
