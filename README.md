@@ -1,7 +1,7 @@
 # Harchive — Personal Engineering & Study Blog
 
 > **🔗 블로그 바로가기 링크 (Quick Access)**
-> **이 브랜치는 이름/경로 전환 검토용입니다.** 아래 Harchive URL은 전환 및 배포 검증 후에 유효합니다. 현재 운영 URL: https://hangjoo99.github.io/HangJoo/
+> 블로그 이름은 2026-12 Harchive로 변경되었습니다. 이전 주소(`/HangJoo/`)의 GitHub Pages는 더 이상 제공되지 않으며, 작성자 닉네임 HangJoo와 HJ 모노그램은 그대로입니다.
 > - 🌐 **내 블로그 웹페이지 바로가기 (Live):** [**https://hangjoo99.github.io/Harchive/**](https://hangjoo99.github.io/Harchive/)
 > - 📖 **NO. 01:** [파이썬 기초 공부: 변수와 조건문](https://hangjoo99.github.io/Harchive/posts/2026-10-13-python-day1-basics-and-conditionals.html) · [Astro 공개 원고](./astro-preview/editorial/python-day1-from-zero.md)
 > - 📖 **NO. 02:** [파이썬 기초 공부: 반복문 for와 while](https://hangjoo99.github.io/Harchive/posts/2026-10-14-python-day2-loops-for-while.html) · [Astro 공개 원고](./astro-preview/editorial/python-day2-loops-for-while.md)

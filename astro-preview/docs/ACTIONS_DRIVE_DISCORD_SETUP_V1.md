@@ -25,7 +25,7 @@
 2. 이름을 `HangJoo Editorial Bot`으로 지정하고 **웹후크 URL 복사**.
 
 ### 4단계. GitHub Repository Secrets 등록
-`HJ-GJ/HangJoo` 저장소 → **Settings → Secrets and variables → Actions → New repository secret**:
+`hangjoo99/Harchive` 저장소 → **Settings → Secrets and variables → Actions → New repository secret**:
 1. `GOOGLE_SERVICE_ACCOUNT_JSON`: 1단계에서 다운로드한 JSON 파일 내용 전체
 2. `DISCORD_WEBHOOK_URL`: 3단계에서 복사한 웹후크 URL
 

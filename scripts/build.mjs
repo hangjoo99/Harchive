@@ -1425,7 +1425,7 @@ function buildShelfIndexHtml(posts) {
         <a href="#notes">Study Notes</a>
         <a href="#projects">Projects</a>
         <a href="#about">About</a>
-        <a href="https://github.com/HJ-GJ/HangJoo" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/hangjoo99" target="_blank" rel="noopener">GitHub</a>
       </nav>
     </div>
   </header>
